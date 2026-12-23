@@ -3,7 +3,7 @@ pipeline {
     stages {
         stage('Run App') {
             steps {
-                bat '"C:\\Users\\Thanmayi  K S\\AppData\\Local\\Programs\\Python\\Python313\\python.exe" app.py'
+                bat '"C:\Users\STUDENT\AppData\Local\Programs\Python\Python313\python.exe" app.py'
             }
         }
         stage('Build Image') {
